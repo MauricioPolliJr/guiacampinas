@@ -1,0 +1,596 @@
+header {
+
+    background-color: rgb(40, 68, 114);
+    text-align: center;
+    padding: 2px;
+    
+
+}
+
+#titulo {
+
+    font-size: 50px;
+    color: white;
+    border: none;
+    margin-bottom: 0px;
+    margin-top: 10px;
+
+}
+
+#subtitulo {
+
+    font-size: 45;
+    color: white;
+    margin-top: 1px;
+    
+
+}
+
+nav {
+
+    background-color: rgb(82, 111, 161);
+    width: 100%;
+    height: 50px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    
+}
+
+.site-nav a {
+
+
+    font-size: 21px;
+    color: white;
+    margin-left: 30px;
+    text-decoration: none;
+    margin-top: 60px;
+    margin-bottom: 30px;
+    height: 100%;
+    text-align: center;
+
+}
+
+.site-nav a:hover {
+
+    color: rgb(82, 111, 161);
+    transition: 0.3s;
+    background-color: rgb(212, 199, 178);
+    height: 100%;
+    width: 100%;
+
+}
+
+body {
+
+    background-color: rgb(214, 201, 187);
+    margin: 0;
+
+}
+
+#pontos {
+
+    font-size: 40px;
+    padding-left: 40px;
+    margin-top: 50px;
+    color: rgb(28, 39, 102);
+
+}
+
+#bandeira {
+
+    position: absolute;
+    width: 100px;
+    top: 35px;
+    left: 170px;
+    border-radius: 10%;
+
+}
+
+#imgtq {
+
+    width: 360px;
+    padding-left: 40px;
+}
+
+#txttq {
+
+    padding-bottom: 60px;
+    padding-left: 50px;
+}
+
+#taquaral {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left
+}
+
+section {
+
+margin-top: 5rem;
+
+}
+
+
+#ptq {
+    color: black;
+    font-size: 22px;
+    text-align: justify;
+    padding-right: 50px;
+
+}
+
+#imgpc {
+
+    width: 360px;
+    padding-left: 40px;
+    padding-right: 40;
+    margin-top: 30px;
+
+}
+
+
+#chapadao {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+
+}
+
+#txtpc {
+
+    padding-bottom: 20px;
+    padding-left: 40px;
+}
+
+#ppc {
+
+    font-size: 22px;
+    text-align: justify;
+    padding-right: 50px;
+
+}
+
+#jequitibas {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+
+}
+
+#imgbj {
+
+    width: 360px;
+    padding-left: 40px;
+    padding-right: 40;
+    margin-top: 60px;
+
+}
+
+#txtbj {
+
+    padding-top: 20px;
+    padding-left: 40px;
+
+}
+
+#pbj {
+
+    font-size: 22px;
+    text-align: justify;
+    padding-right: 50px;
+
+}
+
+#castelo {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+
+}
+
+#imgtc {
+
+    width: 360px;
+    padding-left: 40px;
+    padding-right: 40;
+    margin-top: 60px;
+
+}
+
+#txttc {
+
+    padding-top: 10px;
+    padding-left: 40px;
+
+}
+
+#ptc {
+
+    font-size: 22px;
+    text-align: justify;
+    padding-right: 50px;
+    padding-left: 40px;
+
+}
+
+#hoteis {
+
+    font-size: 40px;
+    padding-left: 40px;
+    margin-top: 70px;
+    margin-bottom: 30px;
+    color: rgb(28, 39, 102);
+
+}
+
+#plaza {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+
+}
+
+#imgrp {
+
+    width: 360px;
+    padding-left: 40px;
+    padding-right: 40;
+    
+
+}
+
+#txtrp {
+
+    padding-bottom: 40px;
+    padding-left: 40px;
+
+}
+
+#prp {
+
+    font-size: 22px;
+    text-align: justify;
+    padding-right: 50px;
+    padding-left: 40px;
+
+}
+
+#vitoria {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+
+}
+
+#imgvh {
+
+    width: 360px;
+    padding-left: 40px;
+    padding-right: 40;
+    margin-top: 60px;
+
+}
+
+#txtvh {
+
+    padding-top: 10px;
+    padding-left: 40px;
+
+}
+
+#pvh {
+
+    font-size: 22px;
+    text-align: justify;
+    padding-right: 50px;
+    padding-left: 40px;
+
+}
+
+#melia {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+
+}
+
+#imgmc {
+
+    width: 360px;
+    padding-left: 40px;
+    padding-right: 40;
+    margin-top: 60px;
+
+}
+
+#txtmc {
+
+    padding-top: 10px;
+    padding-left: 40px;
+
+}
+
+#pmc {
+
+    font-size: 22px;
+    text-align: justify;
+    padding-right: 50px;
+    padding-left: 40px;
+
+}
+
+#comidas {
+
+    font-size: 40px;
+    margin-top: 70px;
+    margin-bottom: 10px;
+    color: rgb(28, 39, 102);
+    margin-left: 40px;
+
+}
+
+#bambu {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+
+}
+
+#imgcb {
+
+    width: 360px;
+    padding-left: 40px;
+    padding-right: 40;
+    margin-top: 10px;
+
+}
+
+#txtcb {
+
+    padding-top: 10px;
+    padding-left: 40px;
+
+}
+
+#pcb {
+
+    font-size: 22px;
+    text-align: justify;
+    padding-right: 50px;
+    padding-left: 40px;
+
+}
+
+#bellini {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+
+}
+
+#imgbr {
+
+    width: 360px;
+    padding-left: 40px;
+    padding-right: 40;
+    margin-top: 60px;
+
+}
+
+#txtbr {
+
+    padding-top: 10px;
+    padding-left: 40px;
+
+}
+
+#pbr {
+
+    font-size: 22px;
+    text-align: justify;
+    padding-right: 50px;
+    padding-left: 40px;
+
+}
+
+#kindai {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+
+}
+
+#imgrk {
+
+    width: 360px;
+    padding-left: 40px;
+    padding-right: 40;
+    margin-top: 60px;
+
+}
+
+#txtrk {
+
+    padding-top: 10px;
+    padding-left: 40px;
+
+}
+
+#prk {
+
+    font-size: 22px;
+    text-align: justify;
+    padding-right: 50px;
+    padding-left: 40px;
+
+}
+
+#compras {
+
+    font-size: 40px;
+    margin-left: 40px;
+    margin-top: 70px;
+    color: rgb(28, 39, 102);
+
+}
+
+#pedro {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+
+}
+
+#imgdp {
+
+    width: 360px;
+    padding-left: 40px;
+    padding-right: 40;
+
+}
+
+#txtdp {
+
+    padding-top: 10px;
+    padding-left: 40px;
+
+}
+
+#pdp {
+
+    font-size: 22px;
+    text-align: justify;
+    padding-right: 50px;
+    padding-left: 40px;
+
+}
+
+#iguatemi {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+
+}
+
+#imgsi {
+
+    width: 360px;
+    padding-left: 40px;
+    padding-right: 40;
+    margin-top: 60px;
+
+}
+
+#txtsi {
+
+    padding-top: 10px;
+    padding-left: 40px;
+
+}
+
+#psi {
+
+    font-size: 22px;
+    text-align: justify;
+    padding-right: 50px;
+    padding-left: 40px;
+
+}
+
+#galleria {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+
+}
+
+#imgsg {
+
+    width: 360px;
+    padding-left: 40px;
+    padding-right: 40;
+    margin-top: 60px;
+
+}
+
+#txtsg {
+
+    padding-top: 10px;
+    padding-left: 40px;
+
+}
+
+#psg {
+
+    font-size: 22px;
+    text-align: justify;
+    padding-right: 50px;
+    padding-left: 40px;
+
+}
+
+#mercado {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+
+}
+
+#imgmm {
+
+    width: 360px;
+    padding-left: 40px;
+    padding-right: 40;
+    margin-top: 60px;
+
+}
+
+#txtmm {
+
+    padding-top: 10px;
+    padding-left: 40px;
+
+}
+
+#pmm {
+
+    font-size: 22px;
+    text-align: justify;
+    padding-right: 50px;
+    padding-left: 40px;
+}
+
+footer {
+
+    background-color: rgb(40, 68, 114);;
+
+}
